@@ -12,7 +12,7 @@ import (
 )
 
 func main() {
-	fmt.Println("4-order-api")
+	fmt.Println("5-order-api-auth")
 	middleware.Init()
 
 	conf := configs.LoadConfig()
